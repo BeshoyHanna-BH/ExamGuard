@@ -197,3 +197,9 @@ For better results:
 - Eye movement and head direction are heuristic signals, not medical-grade gaze tracking.
 - Phone detection quality depends on camera quality, lighting, and how visible the phone is.
 - The first run may take longer because packages or the model may be downloaded automatically.
+
+## 👨‍💻 Author
+
+**Beshoy**  
+ Python Developer | Passionate about building practical tools  
+📌 [GitHub Profile](https://github.com/BeshoyHanna-BH)
